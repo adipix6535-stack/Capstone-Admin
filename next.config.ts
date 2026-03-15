@@ -2,7 +2,7 @@
 const nextConfig = {
   images: {
     remotePatterns: [
-      // Google profile images (for user.photoURL)
+      // Google profile images
       {
         protocol: 'https',
         hostname: 'lh3.googleusercontent.com',
@@ -29,7 +29,7 @@ const nextConfig = {
       },
       {
         protocol: 'https',
-        hostname: '*.googleusercontent.com', // Catch-all for all Google images
+        hostname: '*.googleusercontent.com',
         port: '',
         pathname: '/**',
       },
@@ -48,7 +48,7 @@ const nextConfig = {
         pathname: '/**',
       },
       
-      // Common image hosts for testing
+      // Common image hosts
       {
         protocol: 'https',
         hostname: 'images.unsplash.com',
@@ -82,19 +82,8 @@ const nextConfig = {
         pathname: '/**',
       },
     ],
-    // Optional: You can also use the domains array for simpler config
-    domains: [
-      'lh3.googleusercontent.com',
-      'lh4.googleusercontent.com',
-      'lh5.googleusercontent.com',
-      'lh6.googleusercontent.com',
-      'i.ibb.co',
-      'images.unsplash.com',
-      'images.pexels.com',
-      'via.placeholder.com',
-      'cdn.pixabay.com',
-      'firebasestorage.googleapis.com',
-    ],
+    // REMOVE this domains array completely
+    // domains: [ ... ]  <-- DELETE THIS LINE
   },
 }
 
