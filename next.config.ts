@@ -33,7 +33,7 @@ const nextConfig = {
         port: '',
         pathname: '/**',
       },
-      
+
       // ImgBB for product/category images
       {
         protocol: 'https',
@@ -47,7 +47,7 @@ const nextConfig = {
         port: '',
         pathname: '/**',
       },
-      
+
       // Common image hosts
       {
         protocol: 'https',
@@ -73,7 +73,7 @@ const nextConfig = {
         port: '',
         pathname: '/**',
       },
-      
+
       // Firebase Storage
       {
         protocol: 'https',
@@ -82,9 +82,8 @@ const nextConfig = {
         pathname: '/**',
       },
     ],
-    // REMOVE this domains array completely
-    // domains: [ ... ]  <-- DELETE THIS LINE
+    // The domains array has been removed as recommended
   },
-}
+};
 
-module.exports = nextConfig
+module.exports = nextConfig; // Only need this once!
